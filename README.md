@@ -15,6 +15,6 @@ Core Skills: Object-Oriented Programming, Problem-Solving, Data Structures, Algo
 | Project | Description | Technologies |
 |---|---|---|
 | [Falling Block Survival Game](https://github.com/muftizaidasif-jpg/falling-block-survival-game) | A 2D arcade survival game where players dodge falling obstacles and aim for a high score. | C++, raylib |
-| [Project 2] | Description coming soon. | TBD |
+| [Word Search Game](https://github.com/muftizaidasif-jpg/word-search-game)| A simple program that allows the computer to find all the words contained within given generated Word Search files. | C++ |
 
 
